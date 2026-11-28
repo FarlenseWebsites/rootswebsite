@@ -12,17 +12,18 @@ interface TeamMember {
 
 const founders: TeamMember[] = [
   {
-    name: 'Ritwik Bahuguna',
-    role: 'Founder and General Secretary',
-    image: '/teams/ritwik.png',
-    linkedin: 'https://www.linkedin.com/in/ritwikbahuguna/',
-  },
-  {
     name: 'Ridhima Bahuguna',
-    role: 'Founder and President',
+    role: 'Founder',
     image: '/teams/ridhima.png',
     linkedin: 'https://www.linkedin.com/in/ridhima-bahuguna-5839481b/',
   },
+  {
+    name: 'Ritwik Bahuguna',
+    role: 'Founder',
+    image: '/teams/ritwik.png',
+    linkedin: 'https://www.linkedin.com/in/ritwikbahuguna/',
+  },
+  
 ]
 
 const advisors: TeamMember[] = [
@@ -49,25 +50,25 @@ const advisors: TeamMember[] = [
 const verticalLeads: TeamMember[] = [
   {
     name: 'Trapti Moonat',
-    role: 'Head – Partnerships and Business Development',
+    role: 'Head – Growth',
     image: '/teams/trapti.png',
     linkedin: 'https://www.linkedin.com/in/traptimoonat/ ',
   },
   {
     name: 'Vikas Gupta',
-    role: 'Vertical Lead – Agriculture',
+    role: 'Head  – Agriculture & Environment',
     image: '/teams/vikas.png',
     linkedin: 'https://www.linkedin.com/in/vikasgupta24/',
   },
   {
     name: 'Anirudh Singare',
-    role: 'Senior Program Manager – Sports',
+    role: 'Head – Physical Literacy & Sports',
     image: '/teams/anirudh.png',
     linkedin: 'https://www.linkedin.com/in/anirudhsingare/',
   },
   {
     name: 'Sonia Singh',
-    role: 'Program Manager – Education and Community Development',
+    role: 'Manager – Education & Skills',
     image: '/teams/sonia.png',
     linkedin: 'https://www.linkedin.com/in/sonia-singh-b13a75167/',
   },

@@ -17,7 +17,7 @@ const stories: StoryItem[] = [
   {
     id: 1,
     title: 'Stitching a Brighter Future',
-    subtitle: "Skill and Community Development",
+    subtitle: "Skilling",
     image: '/home/sunita.png',
     textColorClass: 'text-roots-skilled',
     borderClass: 'border-roots-skilled',
@@ -53,7 +53,7 @@ const stories: StoryItem[] = [
   {
     id: 5,
     title: 'Care That Begins Close to Home',
-    subtitle: "Skilling and Community Development",
+    subtitle: "Community Development",
     image: '/home/skill2.png',
     textColorClass: 'text-roots-skilled',
     borderClass: 'text-roots-skilled',

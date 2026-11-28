@@ -4,11 +4,11 @@ import React, { useState } from 'react'
 import Image from 'next/image'
 
 const SECTORS = [
-  { label: 'Sustainable\nAgriculture', color: '#6b9c3e' },
+  { label: 'Agriculture\nEnvironment', color: '#6b9c3e' },
   { label: 'Community\nDevelopment', color: '#745199' },
-  { label: 'Skill\nDevelopment', color: '#c72761' },
-  { label: 'Education', color: '#e88d14' },
-  { label: 'Sports', color: '#3174b5' },
+  { label: 'Skilling', color: '#c72761' },
+  { label: 'Education &\nCareer Readiness', color: '#e88d14' },
+  { label: 'Sports &\n Physical Literacy', color: '#3174b5' },
 ]
 
 const LocationIcon = ({ color }: { color: string }) => (
